@@ -24,3 +24,7 @@ faiss_index/
 # OS
 .DS_Store
 Thumbs.db
+
+.env
+.env.txt
+*.env
