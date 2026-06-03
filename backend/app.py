@@ -3,7 +3,8 @@ RAG Document Q&A - Backend API
 Author: [Your Name]
 Stack: FastAPI, LangChain, Azure OpenAI / OpenAI, FAISS
 """
-
+from dotenv import load_dotenv
+load_dotenv()
 import os
 import uuid
 import logging
